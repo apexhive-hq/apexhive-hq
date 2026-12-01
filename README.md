@@ -16,6 +16,8 @@ Local-first software for AI agent tooling, Web3 payment verification, multi-bran
 |---|---|---|
 | **`slimmcp-proxy`** (`v1.0.5`) | Cuts 60-tool MCP schema context overhead by ~98% across `stdio`, Streamable-HTTP, and SSE upstreams (`Node >=22.13 LTS`). Exposes 3 meta-tools for BM25 discovery, lazy single-tool schema loading, secret redaction, and RBAC rules. | [GitHub](https://github.com/apexhive-hq/slimmcp-proxy) &bull; `npx -y slimmcp-proxy --help` &bull; [Glama](https://glama.ai/mcp/servers/apexhive-hq/slimmcp-proxy) &bull; `MIT` |
 | **`mcp-doctor`** (`v1.0.4`) | Static CI security and context-tax linter for MCP configs and JSON tool catalogs (`Node >=20 LTS`). Detects prompt injections, leaked secrets, bloated schemas, and policy violations with `A–F` grading and SARIF 2.1.0 output. | [GitHub](https://github.com/apexhive-hq/mcp-doctor) &bull; `npx -y apexhive-mcp-doctor status` &bull; `MIT` |
+| **`mcplock`** (`v1.0.0`) | Runtime SHA-256 lock and change detector for MCP tool lists (`Node >=24`, `node:sqlite`). Fail-closes on silent rug pulls, description poisoning, stealth Unicode, and schema drift (`--ci`, JSON, SARIF 2.1.0, `stdio` MCP). | [GitHub](https://github.com/apexhive-hq/mcplock) &bull; `npx -y mcplock --demo` &bull; `MIT` |
+| **`burnguard`** (`v1.0.0`) | Local-first AI API and agent spend circuit breaker (`Node >=24`, `node:sqlite`). Meters OpenAI/Anthropic/Gemini calls on `127.0.0.1`, blocks tight loops, supports `KILL` switch and `stdio` MCP, and trips `429` before runaway bills. | [GitHub](https://github.com/apexhive-hq/burnguard) &bull; `npx -y burnguard --demo` &bull; `MIT` |
 
 ---
 
@@ -53,8 +55,10 @@ Local-first software for AI agent tooling, Web3 payment verification, multi-bran
 npx -y slimmcp-proxy --help
 npx -y slimmcp-proxy status
 
-# 2. Static MCP security & context-tax linter (Node >=20 LTS)
+# 2. Static MCP security, rug-pull locks & AI spend breaker
 npx -y apexhive-mcp-doctor status
+npx -y mcplock --demo
+npx -y burnguard --demo
 
 # 3. Deterministic quant risk gate (Node >=22.13 LTS)
 npx -y slimquant doctor
