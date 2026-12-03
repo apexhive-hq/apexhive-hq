@@ -18,6 +18,7 @@ Local-first software for AI agent tooling, Web3 payment verification, multi-bran
 | **`mcp-doctor`** (`v1.0.4`) | Static CI security and context-tax linter for MCP configs and JSON tool catalogs (`Node >=20 LTS`). Detects prompt injections, leaked secrets, bloated schemas, and policy violations with `A–F` grading and SARIF 2.1.0 output. | [GitHub](https://github.com/apexhive-hq/mcp-doctor) &bull; `npx -y apexhive-mcp-doctor status` &bull; `MIT` |
 | **`mcplock`** (`v1.0.0`) | Runtime SHA-256 lock and change detector for MCP tool lists (`Node >=24`, `node:sqlite`). Fail-closes on silent rug pulls, description poisoning, stealth Unicode, and schema drift (`--ci`, JSON, SARIF 2.1.0, `stdio` MCP). | [GitHub](https://github.com/apexhive-hq/mcplock) &bull; `npx -y @apexhive.hq/mcplock --demo` &bull; `MIT` |
 | **`burnguard`** (`v1.0.0`) | Local-first AI API and agent spend circuit breaker (`Node >=24`, `node:sqlite`). Meters OpenAI/Anthropic/Gemini calls on `127.0.0.1`, blocks tight loops, supports `KILL` switch and `stdio` MCP, and trips `429` before runaway bills. | [GitHub](https://github.com/apexhive-hq/burnguard) &bull; `npx -y burnguard --demo` &bull; `MIT` |
+| **`skillcurator`** (`v1.0.0`) | Human-gated distillation, cold edge-case vault, and swarm governance for `agentskills.io` `SKILL.md` skills (`Node >=24`, `node:sqlite`). Prevents context rot with a fail-closed inbox ledger, secret/path linter, subagent-isolated English prompt pack, and `stdio` MCP server. | [GitHub](https://github.com/apexhive-hq/skillcurator) &bull; `npx -y skillcurator --demo` &bull; `MIT` |
 
 ---
 
@@ -59,6 +60,7 @@ npx -y slimmcp-proxy status
 npx -y apexhive-mcp-doctor status
 npx -y @apexhive.hq/mcplock --demo
 npx -y burnguard --demo
+npx -y skillcurator --demo
 
 # 3. Deterministic quant risk gate (Node >=22.13 LTS)
 npx -y slimquant doctor
