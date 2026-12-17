@@ -19,6 +19,7 @@ Local-first software for AI agent tooling, Web3 payment verification, multi-bran
 | **`mcplock`** (`v1.0.0`) | Runtime SHA-256 lock and change detector for MCP tool lists (`Node >=24`, `node:sqlite`). Fail-closes on silent rug pulls, description poisoning, stealth Unicode, and schema drift (`--ci`, JSON, SARIF 2.1.0, `stdio` MCP). | [GitHub](https://github.com/apexhive-hq/mcplock) &bull; `npx -y @apexhive.hq/mcplock --demo` &bull; `MIT` |
 | **`burnguard`** (`v1.0.0`) | Local-first AI API and agent spend circuit breaker (`Node >=24`, `node:sqlite`). Meters OpenAI/Anthropic/Gemini calls on `127.0.0.1`, blocks tight loops, supports `KILL` switch and `stdio` MCP, and trips `429` before runaway bills. | [GitHub](https://github.com/apexhive-hq/burnguard) &bull; `npx -y burnguard --demo` &bull; `MIT` |
 | **`skillcurator`** (`v1.0.0`) | Human-gated distillation, cold edge-case vault, and swarm governance for `agentskills.io` `SKILL.md` skills (`Node >=24`, `node:sqlite`). Prevents context rot with a fail-closed inbox ledger, secret/path linter, subagent-isolated English prompt pack, and `stdio` MCP server. | [GitHub](https://github.com/apexhive-hq/skillcurator) &bull; `npx -y skillcurator --demo` &bull; `MIT` |
+| **`chatatlas`** (`v1.0.0`) | Local-first unified search, topic evolution markers (`start`/`evolved`/`jump`/`return`), and `A->B->C->A` stitching across 10 AI chat &amp; agent formats (`Node >=24`, `node:sqlite`). Enforces `--scope` account isolation, fail-closed MCP redaction, and optional local LLM embeddings. | [GitHub](https://github.com/apexhive-hq/chatatlas) &bull; `npx -y chatatlas --demo` &bull; `MIT` |
 | **`openapi-slim`** (`v1.0.0`) | Zero-dependency offline CLI (`slim`) with a built-in YAML 1.2 parser compressing OpenAPI 3.0/3.1 specs into a slim LLM endpoint catalog (`Node >=24`). Safely collapses cyclic `$ref`s and prints UTF-8 byte &amp; token reduction stats. | [GitHub](https://github.com/apexhive-hq/openapi-slim) &bull; `npx -y openapi-slim --demo` &bull; `MIT` |
 
 ---
@@ -64,6 +65,7 @@ npx -y apexhive-mcp-doctor status
 npx -y @apexhive.hq/mcplock --demo
 npx -y burnguard --demo
 npx -y skillcurator --demo
+npx -y chatatlas --demo
 npx -y openapi-slim --demo
 npx -y linkrot-guard --demo
 npx -y cassette-guard --demo
