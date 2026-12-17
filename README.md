@@ -39,6 +39,7 @@ Local-first software for AI agent tooling, Web3 payment verification, multi-bran
 | **`open-center-os`** (`v2.2.2`) | Self-hosted multi-branch ERP for schools, studios, and service centers (`Node >=24`, `node:sqlite`) with CRM trial leads, weekly timetables, QR check-in passes, POS invoicing, bilingual EN/ZH receipts, and `scrypt` session auth. | [GitHub](https://github.com/apexhive-hq/open-center-os) &bull; `MIT` |
 | **`dmarczero`** (`v1.0.2`) | Zero-dependency DNS/DMARC/TLS anti-drift guard and streaming `RUA` aggregate analyzer (`Node >=20` CLI / `>=22.13` Worker; rejects `RUF` forensic PII), paired with an authenticated Cloudflare Email Worker and HTML reports. | [GitHub](https://github.com/apexhive-hq/dmarczero) &bull; `MIT` |
 | **`linkrot-guard`** (`v1.0.0`) | Local-first CLI checking supplied links across HTML, Markdown, sitemaps, CSV, and SQLite files (`Node >=24`). Detects 4xx/5xx dead links, broken anchors, and redirect cycles with `--ci`, JSON output, and fail-closed SSRF guardrails on opt-in `--live`. | [GitHub](https://github.com/apexhive-hq/linkrot-guard) &bull; `npx -y linkrot-guard --demo` &bull; `MIT` |
+| **`cassette-guard`** (`v1.0.0`) | Zero-dependency offline CLI scanning recorded HTTP test fixtures (`HAR 1.2`, `nock.back`, `VCR` / `VCR.py` YAML, `Polly.js`) for unmasked credentials and local paths (`Node >=24`), outputting redacted human or JSON reports with zero traffic replay. | [GitHub](https://github.com/apexhive-hq/cassette-guard) &bull; `npx -y cassette-guard --demo` &bull; `MIT` |
 
 ---
 
@@ -65,6 +66,7 @@ npx -y burnguard --demo
 npx -y skillcurator --demo
 npx -y openapi-slim --demo
 npx -y linkrot-guard --demo
+npx -y cassette-guard --demo
 
 # 3. Deterministic quant risk gate (Node >=22.13 LTS)
 npx -y slimquant doctor
