@@ -43,6 +43,7 @@ Local-first software for AI agent tooling, Web3 payment verification, multi-bran
 | **`linkrot-guard`** (`v1.0.0`) | Local-first CLI checking supplied links across HTML, Markdown, sitemaps, CSV, and SQLite files (`Node >=24`). Detects 4xx/5xx dead links, broken anchors, and redirect cycles with `--ci`, JSON output, and fail-closed SSRF guardrails on opt-in `--live`. | [GitHub](https://github.com/apexhive-hq/linkrot-guard) &bull; `npx -y linkrot-guard --demo` &bull; `MIT` |
 | **`cassette-guard`** (`v1.0.0`) | Zero-dependency offline CLI scanning recorded HTTP test fixtures (`HAR 1.2`, `nock.back`, `VCR` / `VCR.py` YAML, `Polly.js`) for unmasked credentials and local paths (`Node >=24`), outputting redacted human or JSON reports with zero traffic replay. | [GitHub](https://github.com/apexhive-hq/cassette-guard) &bull; `npx -y cassette-guard --demo` &bull; `MIT` |
 | **`pathguard`** (`v1.0.0`) | Zero-dependency offline CLI scanning Git-tracked and local file trees for Windows and cross-platform unsafe paths: reserved device names, illegal chars, trailing dots/spaces, `MAX_PATH`, and case conflicts (`Node >=24`). | [GitHub](https://github.com/apexhive-hq/pathguard) &bull; `npx -y pathguard --demo` &bull; `MIT` |
+| **`bindguard`** (`v1.0.0`) | Zero-dependency static inbound-bind checker catching `listen()` calls missing a host, `0.0.0.0` / `::` wildcard binds, Vite/webpack `host: true`, and `vite --host` package scripts (`Node >=24`). | [GitHub](https://github.com/apexhive-hq/bindguard) &bull; `npx -y bindguard --demo` &bull; `MIT` |
 
 ---
 
@@ -73,6 +74,7 @@ npx -y openapi-slim --demo
 npx -y linkrot-guard --demo
 npx -y cassette-guard --demo
 npx -y pathguard --demo
+npx -y bindguard --demo
 
 # 3. Deterministic quant risk gate (Node >=22.13 LTS)
 npx -y slimquant doctor
