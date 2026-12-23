@@ -53,7 +53,7 @@ Local-first software for AI agent tooling, Web3 payment verification, multi-bran
 | Project | Capabilities & Licensing | Links |
 |---|---|---|
 | **`slimquant`** (`v1.0.2`) | Non-advisory deterministic quantitative risk gate, purged walk-forward backtester, Brier hash-chained `node:sqlite` ledger, TradingView Pine Script v6 export, and stdio MCP server (`Node >=22.13 LTS`; zero automated trading). | [GitHub](https://github.com/apexhive-hq/slimquant) &bull; `npx -y slimquant doctor` &bull; `MIT` |
-| **`evalshield-copilot`** (`v3.0.4`) | **EvalShield Copilot — Read-Only Prop-Firm & Futures Risk Shield** (`Node >=24`). Six modules without broker API keys: **Drawdown Guard**, **Cross-Market Sizer**, **Portfolio Anti-Hedge Check**, **Trade Journal (`node:sqlite`)**, **Macro Event Calendar**, and **25k Monte Carlo & Alert Webhook**.<br />*License (ApexHive Dual Source-Available License):* Solo local use: Free · Team: `$99 USDC` · Enterprise: `$499 USDC`. | [GitHub](https://github.com/apexhive-hq/evalshield-copilot) &bull; [Web App](https://evalshield-copilot.apexhive-hq.workers.dev/) |
+| **`evalshield-copilot`** (`v3.1.0`) | **EvalShield Copilot — Read-Only Prop-Firm & Futures Risk Shield** (`Node >=24`, `MIT`). Six modules without broker API keys: **Drawdown Guard**, **Cross-Market Sizer**, **Portfolio Anti-Hedge Check**, **Trade Journal (`node:sqlite`)**, **Macro Event Calendar**, and **25k Monte Carlo & Alert Webhook**. | [GitHub](https://github.com/apexhive-hq/evalshield-copilot) &bull; [Web App](https://evalshield-copilot.apexhive-hq.workers.dev/) &bull; `MIT` |
 
 ---
 
@@ -94,5 +94,5 @@ pnpm run typecheck && pnpm test && pnpm run benchmark
 
 - **Terms of Use:** [apexhive-showcase.pages.dev/terms](https://apexhive-showcase.pages.dev/terms)
 - **Privacy (Zero Telemetry / Zero Cookies):** [apexhive-showcase.pages.dev/privacy](https://apexhive-showcase.pages.dev/privacy)
-- **Refund Policy (EvalShield Copilot):** [apexhive-showcase.pages.dev/refund](https://apexhive-showcase.pages.dev/refund)
+- **Donate (Optional):** [apexhive-showcase.pages.dev/donate](https://apexhive-showcase.pages.dev/donate)
 - **Contact:** `apexhive.hq@proton.me`
