@@ -22,6 +22,7 @@ Local-first software for AI agent tooling, Web3 payment verification, multi-bran
 | **`chatatlas`** (`v1.0.0`) | Local-first unified search, topic evolution markers (`start`/`evolved`/`jump`/`return`), and `A->B->C->A` stitching across 10 AI chat &amp; agent formats (`Node >=24`, `node:sqlite`). Enforces `--scope` account isolation, fail-closed MCP redaction, and optional local LLM embeddings. | [GitHub](https://github.com/apexhive-hq/chatatlas) &bull; `npx -y chatatlas --demo` &bull; `MIT` |
 | **`portlobby`** (`v1.0.0`) | Zero-dependency local multi-port service lobby dashboard (`127.0.0.1` only), read-only workspace &amp; launcher script hazard scanner, `--dry-run` preflight, PID-scoped/loopback `shutdownUrl` safe stop, bundled `SKILL.md`, and `stdio` MCP server (`Node >=24`). | [GitHub](https://github.com/apexhive-hq/portlobby) &bull; `npx -y portlobby --demo` &bull; `MIT` |
 | **`openapi-slim`** (`v1.0.0`) | Zero-dependency offline CLI (`slim`) with a built-in YAML 1.2 parser compressing OpenAPI 3.0/3.1 specs into a slim LLM endpoint catalog (`Node >=24`). Safely collapses cyclic `$ref`s and prints UTF-8 byte &amp; token reduction stats. | [GitHub](https://github.com/apexhive-hq/openapi-slim) &bull; `npx -y openapi-slim --demo` &bull; `MIT` |
+| **`zafkiel-vault`** (`v1.0.0`) | Zero-dependency local AI memory incremental backup CLI (`Node >=24.20.0`, native `node:zlib` Zstd + `node:sqlite` `backup()`). SHA-256 dedup, fast `size + mtimeMs` skip, Tier A/B/C policy, `.zafkielignore`, and GFS `prune --dry-run`. | [GitHub](https://github.com/apexhive-hq/zafkiel-vault) &bull; `npx -y zafkiel-vault --demo` &bull; `MIT` |
 
 ---
 
@@ -31,6 +32,7 @@ Local-first software for AI agent tooling, Web3 payment verification, multi-bran
 |---|---|---|
 | **`zerofiat-base-checkout-kit`** (`v2.1.2`) | Non-custodial Base Mainnet USDC payment verifier on Cloudflare Workers (`Node >=22.18 LTS`) with EOA + Smart Wallet (`ERC-1271` / `EIP-6492`) proofs, Durable Object anti-replay locks, and offline Ed25519 receipts. | [GitHub](https://github.com/apexhive-hq/zerofiat-base-checkout-kit) &bull; [Reference Worker](https://zerofiat-base-checkout-kit.apexhive-hq.workers.dev) &bull; `MIT` |
 | **`web3-ops-automation-pack`** (`v1.0.3`) | Four verification and QA utilities (`Node >=22.18 LTS` / `Python 3.12+`): Base USDC watcher, `finalized` Solana SPL USDC verifier, Playwright EIP-1193 checkout QA harness, and HMAC-authenticated n8n webhooks. | [GitHub](https://github.com/apexhive-hq/web3-ops-automation-pack) &bull; `MIT` |
+| **`@apexhive.hq/chainguard`** (`v1.0.0`) | Read-only Base / EVM contract and vault security sentinel CLI + optional Cloudflare Worker (`Node >=24`, `node:sqlite`). Multi-RPC failover, strict `BigInt` log parsing, anti-replay state, and SSRF-safe HMAC webhooks. | [GitHub](https://github.com/apexhive-hq/chainguard) &bull; `npx -y @apexhive.hq/chainguard watch --demo` &bull; `MIT` |
 
 ---
 
@@ -45,6 +47,8 @@ Local-first software for AI agent tooling, Web3 payment verification, multi-bran
 | **`pathguard`** (`v1.0.0`) | Zero-dependency offline CLI scanning Git-tracked and local file trees for Windows and cross-platform unsafe paths: reserved device names, illegal chars, trailing dots/spaces, `MAX_PATH`, and case conflicts (`Node >=24`). | [GitHub](https://github.com/apexhive-hq/pathguard) &bull; `npx -y pathguard --demo` &bull; `MIT` |
 | **`bindguard`** (`v1.0.0`) | Zero-dependency static inbound-bind checker catching `listen()` calls missing a host, `0.0.0.0` / `::` wildcard binds, Vite/webpack `host: true`, and `vite --host` package scripts (`Node >=24`). | [GitHub](https://github.com/apexhive-hq/bindguard) &bull; `npx -y bindguard --demo` &bull; `MIT` |
 | **`nativelock`** (`v1.0.0`) | Zero-dependency offline CLI auditing `package.json` and lockfiles for dependencies requiring a local C/C++ toolchain (`node-gyp`, `binding.gyp`, or known native addons); allows prebuilt `esbuild`, `workerd`, and Playwright (`Node >=24`). | [GitHub](https://github.com/apexhive-hq/nativelock) &bull; `npx -y nativelock --demo` &bull; `MIT` |
+| **`adstxtguard`** (`v1.0.0`) | Zero-dependency offline CLI validating local `ads.txt`, `app-ads.txt`, and `sellers.json` IAB syntax, required fields, and same-tree cross-checks (`Node >=24`, EN/zh-TW docs). | [GitHub](https://github.com/apexhive-hq/adstxtguard) &bull; `npx -y adstxtguard --demo` &bull; `MIT` |
+| **`@apexhive.hq/packguard`** (`v1.0.0`) | Zero-dependency offline npm pack hygiene checker verifying root MIT `LICENSE`, packed `bin` targets, and zero `dist`/`test`/`node_modules`/secret leaks (`Node >=24`, EN/zh-TW docs). | [GitHub](https://github.com/apexhive-hq/packguard) &bull; `npx -y @apexhive.hq/packguard --demo` &bull; `MIT` |
 
 ---
 
@@ -77,6 +81,10 @@ npx -y cassette-guard --demo
 npx -y pathguard --demo
 npx -y bindguard --demo
 npx -y nativelock --demo
+npx -y adstxtguard --demo
+npx -y @apexhive.hq/packguard --demo
+npx -y @apexhive.hq/chainguard watch --demo
+npx -y zafkiel-vault --demo
 
 # 3. Deterministic quant risk gate (Node >=22.13 LTS)
 npx -y slimquant doctor
