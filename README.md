@@ -22,7 +22,6 @@ Local-first software for AI agent tooling, Web3 payment verification, multi-bran
 | **`chatatlas`** (`v1.0.0`) | Local-first unified search, topic evolution markers (`start`/`evolved`/`jump`/`return`), and `A->B->C->A` stitching across 10 AI chat &amp; agent formats (`Node >=24`, `node:sqlite`). Enforces `--scope` account isolation, fail-closed MCP redaction, and optional local LLM embeddings. | [GitHub](https://github.com/apexhive-hq/chatatlas) &bull; `npx -y chatatlas --demo` &bull; `MIT` |
 | **`portlobby`** (`v1.0.0`) | Zero-dependency local multi-port service lobby dashboard (`127.0.0.1` only), read-only workspace &amp; launcher script hazard scanner, `--dry-run` preflight, PID-scoped/loopback `shutdownUrl` safe stop, bundled `SKILL.md`, and `stdio` MCP server (`Node >=24`). | [GitHub](https://github.com/apexhive-hq/portlobby) &bull; `npx -y portlobby --demo` &bull; `MIT` |
 | **`openapi-slim`** (`v1.0.0`) | Zero-dependency offline CLI (`slim`) with a built-in YAML 1.2 parser compressing OpenAPI 3.0/3.1 specs into a slim LLM endpoint catalog (`Node >=24`). Safely collapses cyclic `$ref`s and prints UTF-8 byte &amp; token reduction stats. | [GitHub](https://github.com/apexhive-hq/openapi-slim) &bull; `npx -y openapi-slim --demo` &bull; `MIT` |
-| **`zafkiel-vault`** (`v1.0.0`) | Zero-dependency local AI memory incremental backup CLI (`Node >=24.20.0`, native `node:zlib` Zstd + `node:sqlite` `backup()`). SHA-256 dedup, fast `size + mtimeMs` skip, Tier A/B/C policy, `.zafkielignore`, and GFS `prune --dry-run`. | [GitHub](https://github.com/apexhive-hq/zafkiel-vault) &bull; `npx -y zafkiel-vault --demo` &bull; `MIT` |
 
 ---
 
@@ -84,7 +83,6 @@ npx -y nativelock --demo
 npx -y adstxtguard --demo
 npx -y @apexhive.hq/packguard --demo
 npx -y @apexhive.hq/chainguard watch --demo
-npx -y zafkiel-vault --demo
 
 # 3. Deterministic quant risk gate (Node >=22.13 LTS)
 npx -y slimquant doctor
